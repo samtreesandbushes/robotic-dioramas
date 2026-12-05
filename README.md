@@ -20,7 +20,7 @@ Developed in residency at Signal Culture, USA. Final piece shown at RAFLOST 2018
 
 An interactive diorama installation following a residency at Hangar, Portugal. [Video](https://vimeo.com/241420884) · [more on my site](https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/installation/beach-scene-painting-machine/)
 
-## Car Crash Cloud Nine @ Akureyri Art Museum
+## Car Crash Cloud Nine @ Akureyri Art Museum (2017)
 
 <a href="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/2010/car-crash-cloud-nine-aam/"><img src="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/files/gimgs/56_p1580600.jpg" width="32%"></a> <a href="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/2010/car-crash-cloud-nine-aam/"><img src="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/files/gimgs/56_p1580584.jpg" width="32%"></a> <a href="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/2010/car-crash-cloud-nine-aam/"><img src="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/files/gimgs/56_p1580587.jpg" width="32%"></a>
 
@@ -32,13 +32,21 @@ Interactive diorama installed for *The Creation of Childhood* at Akureyri Art Mu
 
 Interactive dioramas for RAFLOST, Icelandic Festival of Electronic Arts, at Mengi, Iceland. [Video 1](https://vimeo.com/213378640) · [Video 2](https://vimeo.com/213378612) · [more on my site](https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/installation/raflost--mengi/)
 
-## Six Sins @ SÍM
+## Six Sins @ SÍM (2016)
 
 Neurotic interactive dioramas for the SÍM exhibition space, as part of an exhibition with Arnar Omarsson. [Video 1](https://vimeo.com/213379268) · [Video 2](https://vimeo.com/213379419) · [Video 3](https://vimeo.com/183894265) · [more on my site](https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/installation/six-sins--sim/)
 
-## Also
+## Residencies
 
-A diorama at Vega, Norway (2023).
+- Arctic Hideaway and Vega Island, Norway (2023): generative film, printmaking and interactive robotic dioramas, including a diorama at Vega
+- Signal Culture, New York, USA (2018): Toolmakers Residency, water pumps and robotic dioramas
+- Buinho Fab Lab, Portugal (2018): 3D scanning and printing for interactive robotic dioramas
+- Hangar Arts Centre, Lisbon, Portugal (2017): interactive robotic dioramas
+
+## Talks
+
+- 2019: Remote control robot squirrels, eMute Lab, University of Sussex, UK
+- 2018: Odd Bodies, Emergent Forms, Hugarflug conference, Iceland University of the Arts
 
 ## Credits
 
