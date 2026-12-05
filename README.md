@@ -46,7 +46,7 @@ Interactive headwear for *Counterpoint* at DesignMarch.
 
 ## Residencies
 
-- Vega Island, Norway (2023): a prototype diorama for UNESCO at Vega
+- Vega Island, Norway (2023): a prototype diorama for UNESCO at Vega, and generative films
 - Signal Culture, New York, USA (2018): Toolmakers Residency, water pumps and robotic dioramas
 - Buinho Fab Lab, Portugal (2018): 3D scanning and printing for interactive robotic dioramas, and a diorama made there using 3D scanning
 - Hangar Arts Centre, Lisbon, Portugal (2017): interactive robotic dioramas
