@@ -36,11 +36,19 @@ Interactive dioramas for RAFLOST, Icelandic Festival of Electronic Arts, at Meng
 
 Neurotic interactive dioramas for the SÍM exhibition space, as part of an exhibition with Arnar Omarsson. [Video 1](https://vimeo.com/213379268) · [Video 2](https://vimeo.com/213379419) · [Video 3](https://vimeo.com/183894265) · [more on my site](https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/index.php?/installation/six-sins--sim/)
 
+## RAFLOST (2023)
+
+An interactive robotic diorama for RAFLOST, with Elham Fakouri, former curator at the Nordic House.
+
+## Counterpoint @ DesignMarch
+
+Interactive headwear for *Counterpoint* at DesignMarch.
+
 ## Residencies
 
 - Arctic Hideaway and Vega Island, Norway (2023): generative film, printmaking and interactive robotic dioramas, including a diorama at Vega
 - Signal Culture, New York, USA (2018): Toolmakers Residency, water pumps and robotic dioramas
-- Buinho Fab Lab, Portugal (2018): 3D scanning and printing for interactive robotic dioramas
+- Buinho Fab Lab, Portugal (2018): 3D scanning and printing for interactive robotic dioramas, and a diorama made there using 3D scanning
 - Hangar Arts Centre, Lisbon, Portugal (2017): interactive robotic dioramas
 
 ## Talks
